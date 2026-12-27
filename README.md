@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="docs/icon.png" width="120" alt="Я.Муза">
+  <img src="docs/icon.png" width="120" alt="Muza">
 </p>
 
-<h1 align="center">Я.Муза</h1>
+<h1 align="center">Muza</h1>
 <p align="center"><b>Твоя музыка. Твоя муза.</b><br>
 Неофициальный плеер Яндекс Музыки для Android — телефона и автомагнитолы.</p>
 
 ---
 
-<p align="center"><img src="docs/screens-phone.png" alt="Я.Муза на телефоне"></p>
-<p align="center"><img src="docs/screens-car.png" alt="Я.Муза на магнитоле"></p>
+<p align="center"><img src="docs/screens-phone.png" alt="Muza на телефоне"></p>
+<p align="center"><img src="docs/screens-car.png" alt="Muza на магнитоле"></p>
 
 ## Что это
 
-Я.Муза — аккуратный плеер для твоей подписки Яндекс Музыки: без лишних экранов, с крупным интерфейсом для машины. Работает с твоим собственным аккаунтом и подпиской — ничего не обходит и не взламывает.
+Muza — аккуратный плеер для твоей подписки Яндекс Музыки: без лишних экранов, с крупным интерфейсом для машины. Работает с твоим собственным аккаунтом и подпиской — ничего не обходит и не взламывает.
 
 ## Возможности
 
@@ -34,7 +34,7 @@
 
 ## Установка
 
-1. Открой [Releases](../../releases) и скачай последний `YaMuza-*.apk`.
+1. Открой [Releases](../../releases) и скачай последний `Muza-*.apk`.
 2. Установи (Android попросит разрешить установку из этого источника).
 3. Войди через Яндекс: приложение покажет код, введи его на странице Яндекса.
 
@@ -49,7 +49,7 @@
 
 ## Благодарности
 
-- **[MarshalX/yandex-music-api](https://github.com/MarshalX/yandex-music-api)** — неофициальная Python-библиотека для API Яндекс Музыки (автор — Ilya Siamionau, [@MarshalX](https://github.com/MarshalX)). Эндпоинты, подписи запросов и вход по OAuth в Я.Музе сверены с ней. Без многолетнего труда автора этого приложения бы не было.
+- **[MarshalX/yandex-music-api](https://github.com/MarshalX/yandex-music-api)** — неофициальная Python-библиотека для API Яндекс Музыки (автор — Ilya Siamionau, [@MarshalX](https://github.com/MarshalX)). Эндпоинты, подписи запросов и вход по OAuth в Muza сверены с ней. Без многолетнего труда автора этого приложения бы не было.
 - [AndroidX Media3](https://github.com/androidx/media) (ExoPlayer), [Jetpack Compose](https://developer.android.com/jetpack/compose), [OkHttp](https://github.com/square/okhttp), [Coil](https://github.com/coil-kt/coil).
 
 ## Дисклеймер
