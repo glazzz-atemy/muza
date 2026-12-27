@@ -2,7 +2,7 @@
   <img src="docs/icon.png" width="120" alt="Я.Муза">
 </p>
 
-<h1 align="center"><span>Я</span>.Муза</h1>
+<h1 align="center">Я.Муза</h1>
 <p align="center"><b>Твоя музыка. Твоя муза.</b><br>
 Неофициальный плеер Яндекс Музыки для Android — телефона и автомагнитолы.</p>
 
@@ -43,6 +43,11 @@
 - Токен хранится зашифрованным ключом Android Keystore и отправляется только на серверы Яндекса.
 - Никаких сторонних серверов, аналитики и трекеров. Приложение общается только с Яндексом и (для обновлений) с GitHub.
 - Обновление ставится, только если APK подписан тем же ключом, что и установленная версия.
+
+## Благодарности
+
+- **[MarshalX/yandex-music-api](https://github.com/MarshalX/yandex-music-api)** — неофициальная Python-библиотека для API Яндекс Музыки (автор — Илья Семёнов, [@MarshalX](https://github.com/MarshalX)). Эндпоинты, подписи запросов и вход по OAuth в Я.Музе сверены с ней. Без многолетнего труда автора этого приложения бы не было.
+- [AndroidX Media3](https://github.com/androidx/media) (ExoPlayer), [Jetpack Compose](https://developer.android.com/jetpack/compose), [OkHttp](https://github.com/square/okhttp), [Coil](https://github.com/coil-kt/coil).
 
 ## Дисклеймер
 
