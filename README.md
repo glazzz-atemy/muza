@@ -46,7 +46,7 @@
 
 ## Благодарности
 
-- **[MarshalX/yandex-music-api](https://github.com/MarshalX/yandex-music-api)** — неофициальная Python-библиотека для API Яндекс Музыки (автор — Илья Семёнов, [@MarshalX](https://github.com/MarshalX)). Эндпоинты, подписи запросов и вход по OAuth в Я.Музе сверены с ней. Без многолетнего труда автора этого приложения бы не было.
+- **[MarshalX/yandex-music-api](https://github.com/MarshalX/yandex-music-api)** — неофициальная Python-библиотека для API Яндекс Музыки (автор — Ilya Siamionau, [@MarshalX](https://github.com/MarshalX)). Эндпоинты, подписи запросов и вход по OAuth в Я.Музе сверены с ней. Без многолетнего труда автора этого приложения бы не было.
 - [AndroidX Media3](https://github.com/androidx/media) (ExoPlayer), [Jetpack Compose](https://developer.android.com/jetpack/compose), [OkHttp](https://github.com/square/okhttp), [Coil](https://github.com/coil-kt/coil).
 
 ## Дисклеймер
