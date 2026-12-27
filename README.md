@@ -8,8 +8,8 @@
 
 ---
 
-<p align="center"><img src="docs/screens-phone.png" alt="Muza на телефоне"></p>
-<p align="center"><img src="docs/screens-car.png" alt="Muza на магнитоле"></p>
+<p align="center"><img src="docs/muza-phone.png" alt="Muza на телефоне"></p>
+<p align="center"><img src="docs/muza-car.png" alt="Muza на магнитоле"></p>
 
 ## Что это
 
